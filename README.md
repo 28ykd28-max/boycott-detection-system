@@ -1,1 +1,0 @@
-# boycott-detection-system
